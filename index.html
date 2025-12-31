@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>JuGo! Natural</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍹 JuGo! Natural</h1>
+
+<h2>Arma tu pedido</h2>
+
+<label>Fruta</label>
+<select id="fruta" onchange="calcularTotal()">
+  <option>Mango</option>
+  <option>Mora</option>
+  <option>Fresa</option>
+  <option>Uva</option>
+  <option>Lulo</option>
+  <option>Frutos Amarilos</option>
+  <option>Frutos Rojos</option>
+  <option>Maracuyá</option>
+  <option>Guanábana</option>
+</select>
+
+<label>Base</label>
+<select id="base"onchange="calcularTotal()">
+  <option>Agua</option>
+  <option>Leche normal</option>
+  <option>Leche deslactosada</option>
+</select>
+
+<label>Azúcar</label>
+<select id="azucar"onchange="calcularTotal()">
+  <option>Con azúcar</option>
+  <option>Sin azúcar</option>
+   onchange="calcularTotal()"
+</select>
+
+<h3>Milo</h3>
+<select id="milo"onchange="calcularTotal()">
+  <option>Ninguno</option>
+  <option>Milo frío</option>
+  <option>Milo caliente</option>
+   onchange="calcularTotal()"
+</select>
+
+<h3>Sándwich</h3>
+<label><input type="checkbox" value="Jamón"> Jamón</label>
+<label><input type="checkbox" value="Queso"> Queso</label>
+<label><input type="checkbox" value="Lechuga"> Lechuga</label>
+<label><input type="checkbox" value="Tomate"> Tomate</label>
+
+<h3>Salsas</h3>
+<label><input type="checkbox" value="Tomate"> Tomate</label>
+<label><input type="checkbox" value="Tártara"> Tártara</label>
+
+<h3>Pago</h3>
+<select id="pago"onchange="calcularTotal()">
+  <option>Efectivo</option>
+  <option>Nequi</option>
+  <option>Daviplata</option>
+  <option>Bancolombia</option>
+  <option>PSE</option>
+  <option>Bre-B</option>
+</select>
+
+<h3>Entrega</h3>
+<select id="entrega"onchange="calcularTotal()">
+  <option>Recoger</option>
+  <option>Domicilio</option>
+  <option>Rappi</option>
+  <h2>Total: $<span id="total">0</span></h2>
+
+</select>
+
+<button onclick="enviarWhatsApp()">📲 Pedir por WhatsApp</button>
+<h2>🛒 Carrito</h2>
+<ul id="listaCarrito"></ul>
+
+<h2>Total: $<span id="total">0</span></h2>
+
+<button onclick="agregarAlCarrito()">➕ Agregar al carrito</button>
+
+<script src="app.js"></script>
+</body>
+</html>
